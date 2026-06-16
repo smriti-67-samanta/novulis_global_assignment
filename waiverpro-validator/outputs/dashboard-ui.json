@@ -1,0 +1,219 @@
+[
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "+ New Application",
+    "retrieved_at": "2026-06-16T12:24:18.553Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "My Applications",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Facilities",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Action Items",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "User Management",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Announcements",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Settings",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "FAQs",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Tickets",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "A",
+    "component_selector": "a",
+    "actual_text_content": "Contact",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Take a Tour",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "H1",
+    "component_selector": "h1",
+    "actual_text_content": "My Applications",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "INPUT",
+    "component_selector": "input",
+    "actual_text_content": "Search",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "AD",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "All",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Patient Needs Waiver (PNW) Request",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Program Flexibility (PF) Request",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "All Applications",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Draft",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Submitted",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Reopen",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "In Review",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Rejected",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Approved",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Evaluator Review",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Manager Review",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Revoked",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "BUTTON",
+    "component_selector": "button",
+    "actual_text_content": "Expired",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "H3",
+    "component_selector": "h3",
+    "actual_text_content": "Applications by Type",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "component_type": "H3",
+    "component_selector": "h3",
+    "actual_text_content": "Applications Overview",
+    "retrieved_at": "2026-06-16T12:24:18.556Z"
+  }
+]

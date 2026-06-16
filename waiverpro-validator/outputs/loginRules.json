@@ -1,0 +1,30 @@
+{
+  "page_url": "/login",
+
+  "expected_components": [
+
+    {
+      "type":"input",
+      "placeholder":"m@example.com"
+    },
+
+    {
+      "type":"input",
+      "name":"password"
+    },
+
+    {
+      "type":"button",
+      "text":"Login"
+    },
+
+    {
+      "type":"link",
+      "text":"Forgot your password?"
+    }
+
+  ],
+
+  "expected_redirect":
+  "My Applications"
+}

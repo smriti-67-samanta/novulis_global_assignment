@@ -1,0 +1,41 @@
+{
+  "page_group": "/dashboard/*",
+
+  "required_components": [
+
+    "+ New Application",
+
+    "My Applications",
+
+    "Facilities",
+
+    "Action Items",
+
+    "User Management",
+
+    "Announcements",
+
+    "Settings",
+
+    "FAQs",
+
+    "Tickets",
+
+    "Contact",
+
+    "Take a Tour",
+
+    "Search"
+
+  ],
+
+  "optional_components": [
+
+    "Notifications",
+
+    "Logout",
+
+    "Healthcare Waiver Management"
+
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "page_url": "/",
+
+  "page_name": "Landing Page",
+
+  "expected_components": [
+
+    {
+      "type": "heading",
+      "text":
+      "Healthcare Waiver Management"
+    },
+
+    {
+      "type": "text",
+      "text":
+      "Streamline your regulatory waiver process from submission to approval"
+    },
+
+    {
+      "type": "input",
+      "placeholder":
+      "Search waivers"
+    },
+
+    {
+      "type":"section",
+      "text":
+      "All Waiver Programs"
+    },
+
+    {
+      "type":"button",
+      "text":
+      "Getting Started"
+    },
+
+    {
+      "type":"footer",
+      "text":
+      "Privacy Policy"
+    },
+
+    {
+      "type":"footer",
+      "text":
+      "Terms of Service"
+    },
+
+    {
+      "type":"footer",
+      "text":
+      "Copyright © 2025 WaiverPro"
+    }
+
+  ]
+}

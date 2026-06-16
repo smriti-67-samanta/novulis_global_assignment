@@ -1,0 +1,74 @@
+[
+  {
+    "component_type": "heading",
+    "component_selector": "h1,h2,h3",
+    "actual_text_content": "Healthcare Waiver\nManagement",
+    "page_url": "/"
+  },
+  {
+    "component_type": "heading",
+    "component_selector": "h1,h2,h3",
+    "actual_text_content": "All Waiver Programs",
+    "page_url": "/"
+  },
+  {
+    "component_type": "heading",
+    "component_selector": "h1,h2,h3",
+    "actual_text_content": "Patient Needs Waiver (PNW) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "heading",
+    "component_selector": "h1,h2,h3",
+    "actual_text_content": "Program Flexibility (PF) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "heading",
+    "component_selector": "h1,h2,h3",
+    "actual_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "button",
+    "component_selector": "button",
+    "actual_text_content": "Patient Needs Waiver (PNW) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "button",
+    "component_selector": "button",
+    "actual_text_content": "Program Flexibility (PF) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "button",
+    "component_selector": "button",
+    "actual_text_content": "Workforce Shortage Waiver (WSW) Request",
+    "page_url": "/"
+  },
+  {
+    "component_type": "input",
+    "component_selector": "input",
+    "actual_text_content": "Search waivers",
+    "page_url": "/"
+  },
+  {
+    "component_type": "link",
+    "component_selector": "a",
+    "actual_text_content": "Getting Started",
+    "page_url": "/"
+  },
+  {
+    "component_type": "link",
+    "component_selector": "a",
+    "actual_text_content": "Privacy Policy",
+    "page_url": "/"
+  },
+  {
+    "component_type": "link",
+    "component_selector": "a",
+    "actual_text_content": "Terms of Service",
+    "page_url": "/"
+  }
+]

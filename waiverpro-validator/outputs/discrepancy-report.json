@@ -1,0 +1,32 @@
+[
+  {
+    "expected_text_content": "Healthcare Waiver Management",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "expected_text_content": "Search waivers",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "expected_text_content": "All Waiver Programs",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "expected_text_content": "Getting Started",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "expected_text_content": "Privacy Policy",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "expected_text_content": "Terms of Service",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  }
+]

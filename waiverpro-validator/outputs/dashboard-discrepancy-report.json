@@ -1,0 +1,107 @@
+[
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "+ New Application",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "My Applications",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Facilities",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Action Items",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "User Management",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Announcements",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Settings",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "FAQs",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Tickets",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Contact",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Take a Tour",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Search",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": false,
+    "discrepancy_reason": null
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Notifications",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": true,
+    "discrepancy_reason": "Optional"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Logout",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": true,
+    "discrepancy_reason": "Optional"
+  },
+  {
+    "page_url": "/dashboard/my-applications",
+    "expected_text_content": "Healthcare Waiver Management",
+    "guideline_reference": "Section 4",
+    "discrepancy_flag": true,
+    "discrepancy_reason": "Optional"
+  }
+]
