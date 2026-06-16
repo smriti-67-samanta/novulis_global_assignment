@@ -1,0 +1,1 @@
+# novulis_global_assignment
